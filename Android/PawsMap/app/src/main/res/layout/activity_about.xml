@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/aboutRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F7F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🐾 PawsMap"
+            android:textColor="#164E43"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Find them. Help them. Protect them."
+            android:textColor="#66736F"
+            android:textSize="15sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="About the Application"
+            android:textColor="#164E43"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="PawsMap is a community-based mobile application that allows users to report stray animals, identify animals that need help, share regular feeding locations and promote animals available for adoption. Reports are displayed on Google Maps and stored on the PawsMap server."
+            android:textColor="#263832"
+            android:textSize="14sp"
+            android:lineSpacingExtra="4dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Developed By"
+            android:textColor="#164E43"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="1. MUHAMMAD FIRDAUS BIN OTHMAN — 2025483046\n2. MUHAMMAD KHYRUL FAZLIE BIN AZILINI — 2025485306\n3. MUHAMMAD FARHAN FARIS BIN ADNAN — 2025483456\n4. MOHAMAD DENNIS LUQMAN — 2025485938"
+            android:textColor="#263832"
+            android:textSize="14sp"
+            android:lineSpacingExtra="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Development Technologies"
+            android:textColor="#164E43"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Android: Java and XML\nBackend: PHP and Laravel\nDatabase: MySQL\nMapping: Google Maps SDK and GPS"
+            android:textColor="#263832"
+            android:textSize="14sp"
+            android:lineSpacingExtra="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Source Code"
+            android:textColor="#164E43"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvGithubLink"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:autoLink="web"
+            android:linksClickable="true"
+            android:text="GitHub repository URL to be added"
+            android:textColor="#167A62"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:gravity="center"
+            android:text="© 2026 PawsMap. All rights reserved."
+            android:textColor="#718078"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+</ScrollView>

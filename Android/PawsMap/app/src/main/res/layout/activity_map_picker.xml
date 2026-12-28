@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mapPickerRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F4F7F5">
+
+    <LinearLayout
+        android:id="@+id/pickerHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:paddingTop="14dp"
+        android:paddingBottom="14dp"
+        android:background="#164E43">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Choose Report Location"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="Tap the map to choose a place, or move the map under the centre pin. Pinch to zoom or use + and −."
+            android:textColor="#D1E7DF"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <fragment
+            android:id="@+id/locationPickerMap"
+            android:name="com.google.android.gms.maps.SupportMapFragment"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <ImageView
+            android:layout_width="40dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center"
+            android:src="@android:drawable/ic_menu_mylocation"
+            android:contentDescription="Fixed centre location marker"
+            android:padding="4dp"
+            android:translationY="-18dp"
+            android:tint="#D32F2F" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end|center_vertical"
+            android:layout_marginEnd="12dp"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:elevation="5dp">
+
+            <TextView
+                android:id="@+id/btnZoomIn"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:gravity="center"
+                android:text="+"
+                android:textSize="30sp"
+                android:textStyle="normal"
+                android:textColor="#164E43"
+                android:background="@drawable/zoom_control_button"
+                android:clickable="true"
+                android:focusable="true"
+                android:contentDescription="Zoom in" />
+
+            <View
+                android:layout_width="32dp"
+                android:layout_height="1dp"
+                android:layout_gravity="center"
+                android:background="#DCE5E0" />
+
+            <TextView
+                android:id="@+id/btnZoomOut"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:gravity="center"
+                android:text="−"
+                android:textSize="30sp"
+                android:textStyle="normal"
+                android:textColor="#164E43"
+                android:background="@drawable/zoom_control_button"
+                android:clickable="true"
+                android:focusable="true"
+                android:contentDescription="Zoom out" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnMyLocation"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:layout_gravity="bottom|end"
+            android:layout_marginEnd="12dp"
+            android:layout_marginBottom="14dp"
+            android:text="My Location"
+            android:textAllCaps="false"
+            android:textColor="#164E43"
+            android:backgroundTint="#FFFFFF" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tvSelectedAddress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="16dp"
+        android:paddingTop="12dp"
+        android:paddingEnd="16dp"
+        android:text="Finding address..."
+        android:textColor="#26332F"
+        android:textStyle="bold"
+        android:background="#E5F1EC" />
+
+    <TextView
+        android:id="@+id/tvSelectedCoordinates"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="16dp"
+        android:paddingTop="6dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="12dp"
+        android:text="Coordinates"
+        android:textColor="#66736F"
+        android:textSize="12sp"
+        android:background="#E5F1EC" />
+
+    <Button
+        android:id="@+id/btnConfirmLocation"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_margin="14dp"
+        android:text="Confirm Location"
+        android:textAllCaps="false"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#164E43" />
+</LinearLayout>
