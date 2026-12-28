@@ -97,7 +97,7 @@
             android:layout_marginTop="8dp"
             android:autoLink="web"
             android:linksClickable="true"
-            android:text="GitHub repository URL to be added"
+            android:text="https://github.com/Luqq-xyz/PawsMap"
             android:textColor="#167A62"
             android:textSize="14sp" />
 
